@@ -58,7 +58,7 @@ export function Hero() {
             </div>
             <h3 className="font-semibold mb-2">Non-custodial</h3>
             <p className="text-sm text-muted-foreground">
-              Vous gardez le contrôle total de vos clés privées. Personne d'autre n'a accès à vos fonds.
+              Vous gardez le contrôle total de vos clés privées. Personne d&apos;autre n&apos;a accès à vos fonds.
             </p>
           </div>
 

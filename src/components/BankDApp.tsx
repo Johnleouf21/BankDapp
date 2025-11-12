@@ -105,7 +105,7 @@ export function BankDApp() {
           <Alert className="border-primary/20 bg-primary/5">
             <AlertCircle className="h-5 w-5 text-primary" />
             <AlertDescription className="text-base">
-              Veuillez connecter votre wallet en utilisant le bouton "Connect Wallet" ci-dessus pour accéder à vos fonctionnalités bancaires.
+              Veuillez connecter votre wallet en utilisant le bouton &quot;Connect Wallet&quot; ci-dessus pour accéder à vos fonctionnalités bancaires.
             </AlertDescription>
           </Alert>
         </CardContent>

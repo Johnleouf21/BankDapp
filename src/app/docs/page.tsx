@@ -1,3 +1,4 @@
+import Link from "next/link"
 import { Header } from "@/components/layout/Header"
 import { Footer } from "@/components/layout/Footer"
 import { BookOpen, Code, Wallet, ArrowRight } from "lucide-react"
@@ -43,10 +44,10 @@ export default function DocsPage() {
                 <div className="space-y-4 text-muted-foreground">
                   <div>
                     <h3 className="font-semibold text-foreground mb-2">1. Connectez votre wallet</h3>
-                    <p>Cliquez sur le bouton "Connect Wallet" dans le header et sélectionnez votre wallet (MetaMask, WalletConnect, etc.)</p>
+                    <p>Cliquez sur le bouton &quot;Connect Wallet&quot; dans le header et sélectionnez votre wallet (MetaMask, WalletConnect, etc.)</p>
                   </div>
                   <div>
-                    <h3 className="font-semibold text-foreground mb-2">2. Assurez-vous d'être sur le bon réseau</h3>
+                    <h3 className="font-semibold text-foreground mb-2">2. Assurez-vous d&apos;être sur le bon réseau</h3>
                     <p>Bank DApp fonctionne sur Ethereum Mainnet et Sepolia Testnet</p>
                   </div>
                   <div>
@@ -62,8 +63,8 @@ export default function DocsPage() {
                 <div className="space-y-4 text-muted-foreground">
                   <p>Pour déposer des ETH sur le contrat:</p>
                   <ol className="list-decimal list-inside space-y-2 ml-4">
-                    <li>Entrez le montant souhaité dans le champ "Montant (ETH)"</li>
-                    <li>Cliquez sur le bouton "Déposer"</li>
+                    <li>Entrez le montant souhaité dans le champ &quot;Montant (ETH)&quot;</li>
+                    <li>Cliquez sur le bouton &quot;Déposer&quot;</li>
                     <li>Confirmez la transaction dans votre wallet</li>
                     <li>Attendez la confirmation sur la blockchain</li>
                   </ol>
@@ -81,11 +82,11 @@ export default function DocsPage() {
                   <ol className="list-decimal list-inside space-y-2 ml-4">
                     <li>Vérifiez votre solde disponible</li>
                     <li>Entrez le montant à retirer (doit être ≤ à votre solde)</li>
-                    <li>Cliquez sur "Retirer"</li>
+                    <li>Cliquez sur &quot;Retirer&quot;</li>
                     <li>Confirmez la transaction</li>
                   </ol>
                   <div className="mt-4 p-4 bg-yellow-500/10 rounded-lg border border-yellow-500/20">
-                    <p className="text-sm"><strong>Attention:</strong> Assurez-vous d'avoir assez d'ETH pour les frais de gas.</p>
+                    <p className="text-sm"><strong>Attention:</strong> Assurez-vous d&apos;avoir assez d&apos;ETH pour les frais de gas.</p>
                   </div>
                 </div>
               </div>
@@ -146,13 +147,13 @@ export default function DocsPage() {
               <p className="text-muted-foreground mb-8">
                 Connectez votre wallet et commencez à utiliser Bank DApp
               </p>
-              <a
+              <Link
                 href="/"
                 className="inline-flex items-center justify-center h-11 px-8 rounded-md bg-primary text-primary-foreground font-medium hover:bg-primary/90 transition-colors gap-2"
               >
-                Lancer l'application
+                Lancer l&apos;application
                 <ArrowRight className="h-4 w-4" />
-              </a>
+              </Link>
             </div>
           </div>
         </section>

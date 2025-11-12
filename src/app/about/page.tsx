@@ -1,3 +1,4 @@
+import Link from "next/link"
 import { Header } from "@/components/layout/Header"
 import { Footer } from "@/components/layout/Footer"
 import { Shield, Users, Target, Zap } from "lucide-react"
@@ -40,11 +41,11 @@ export default function AboutPage() {
                   <h2 className="text-3xl font-bold mb-4">Notre Mission</h2>
                   <p className="text-muted-foreground mb-4">
                     Bank DApp est né de la conviction que la finance décentralisée doit être
-                    accessible à tous. Nous créons des outils qui simplifient l'interaction avec
+                    accessible à tous. Nous créons des outils qui simplifient l&apos;interaction avec
                     la blockchain Ethereum tout en maintenant les plus hauts standards de sécurité.
                   </p>
                   <p className="text-muted-foreground">
-                    Notre objectif est de démocratiser l'accès aux services financiers
+                    Notre objectif est de démocratiser l&apos;accès aux services financiers
                     décentralisés et de donner à chacun le contrôle total de ses actifs numériques.
                   </p>
                 </div>
@@ -120,7 +121,7 @@ export default function AboutPage() {
                   </div>
                   <h3 className="font-semibold mb-2">Communauté</h3>
                   <p className="text-sm text-muted-foreground">
-                    Construire ensemble l'avenir de la finance.
+                    Construire ensemble l&apos;avenir de la finance.
                   </p>
                 </div>
               </div>
@@ -134,14 +135,14 @@ export default function AboutPage() {
             <div className="max-w-3xl mx-auto text-center">
               <h2 className="text-3xl font-bold mb-4">Rejoignez la Révolution DeFi</h2>
               <p className="text-muted-foreground mb-8">
-                Commencez dès aujourd'hui à gérer vos ETH de manière décentralisée
+                Commencez dès aujourd&apos;hui à gérer vos ETH de manière décentralisée
               </p>
-              <a
+              <Link
                 href="/"
                 className="inline-flex items-center justify-center h-11 px-8 rounded-md bg-primary text-primary-foreground font-medium hover:bg-primary/90 transition-colors"
               >
-                Retour à l'accueil
-              </a>
+                Retour à l&apos;accueil
+              </Link>
             </div>
           </div>
         </section>

@@ -37,7 +37,7 @@ export default function Home() {
                 Sécurité de niveau entreprise
               </h2>
               <p className="text-muted-foreground">
-                Notre infrastructure repose sur les standards les plus élevés de l'industrie blockchain
+                Notre infrastructure repose sur les standards les plus élevés de l&apos;industrie blockchain
               </p>
             </div>
 
@@ -88,7 +88,7 @@ export default function Home() {
               href="#dapp"
               className="inline-flex items-center justify-center h-11 px-8 rounded-md bg-primary text-primary-foreground font-medium hover:bg-primary/90 transition-colors"
             >
-              Lancer l'application
+              Lancer l&apos;application
             </a>
           </div>
         </div>

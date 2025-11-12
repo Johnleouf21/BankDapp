@@ -1,5 +1,6 @@
 'use client'
 
+import Link from 'next/link'
 import { Github, Twitter, Mail, Shield, Lock, FileText } from "lucide-react"
 
 export function Footer() {
@@ -17,13 +18,13 @@ export function Footer() {
               Votre banque décentralisée pour gérer vos actifs Ethereum en toute sécurité.
             </p>
             <div className="flex gap-3">
-              <a href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+              <a href="#" className="text-muted-foreground hover:text-foreground transition-colors" aria-label="Github">
                 <Github className="h-5 w-5" />
               </a>
-              <a href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+              <a href="#" className="text-muted-foreground hover:text-foreground transition-colors" aria-label="Twitter">
                 <Twitter className="h-5 w-5" />
               </a>
-              <a href="#" className="text-muted-foreground hover:text-foreground transition-colors">
+              <a href="#" className="text-muted-foreground hover:text-foreground transition-colors" aria-label="Email">
                 <Mail className="h-5 w-5" />
               </a>
             </div>
@@ -34,16 +35,16 @@ export function Footer() {
             <h4 className="font-semibold text-sm">Produit</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li>
-                <a href="/#features" className="hover:text-foreground transition-colors">Fonctionnalités</a>
+                <Link href="/#features" className="hover:text-foreground transition-colors">Fonctionnalités</Link>
               </li>
               <li>
-                <a href="/#dapp" className="hover:text-foreground transition-colors">Application</a>
+                <Link href="/#dapp" className="hover:text-foreground transition-colors">Application</Link>
               </li>
               <li>
-                <a href="/docs" className="hover:text-foreground transition-colors">Documentation</a>
+                <Link href="/docs" className="hover:text-foreground transition-colors">Documentation</Link>
               </li>
               <li>
-                <a href="/#security" className="hover:text-foreground transition-colors">Sécurité</a>
+                <Link href="/#security" className="hover:text-foreground transition-colors">Sécurité</Link>
               </li>
             </ul>
           </div>
@@ -53,16 +54,16 @@ export function Footer() {
             <h4 className="font-semibold text-sm">Ressources</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li>
-                <a href="/docs" className="hover:text-foreground transition-colors">Guide</a>
+                <Link href="/docs" className="hover:text-foreground transition-colors">Guide</Link>
               </li>
               <li>
-                <a href="/docs" className="hover:text-foreground transition-colors">Tutoriels</a>
+                <Link href="/docs" className="hover:text-foreground transition-colors">Tutoriels</Link>
               </li>
               <li>
-                <a href="/about" className="hover:text-foreground transition-colors">À propos</a>
+                <Link href="/about" className="hover:text-foreground transition-colors">À propos</Link>
               </li>
               <li>
-                <a href="/docs" className="hover:text-foreground transition-colors">FAQ</a>
+                <Link href="/docs" className="hover:text-foreground transition-colors">FAQ</Link>
               </li>
             </ul>
           </div>
@@ -72,22 +73,22 @@ export function Footer() {
             <h4 className="font-semibold text-sm">Légal</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li>
-                <a href="/docs" className="hover:text-foreground transition-colors flex items-center gap-2">
+                <Link href="/docs" className="hover:text-foreground transition-colors flex items-center gap-2">
                   <FileText className="h-3 w-3" />
                   Conditions
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/privacy" className="hover:text-foreground transition-colors flex items-center gap-2">
+                <Link href="/privacy" className="hover:text-foreground transition-colors flex items-center gap-2">
                   <Shield className="h-3 w-3" />
                   Confidentialité
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/#security" className="hover:text-foreground transition-colors flex items-center gap-2">
+                <Link href="/#security" className="hover:text-foreground transition-colors flex items-center gap-2">
                   <Lock className="h-3 w-3" />
                   Sécurité
-                </a>
+                </Link>
               </li>
             </ul>
           </div>

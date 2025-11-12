@@ -43,11 +43,11 @@ export default function PrivacyPage() {
                 <div className="space-y-4 text-muted-foreground">
                   <p>
                     Bank DApp est une application décentralisée qui respecte votre vie privée.
-                    Cette politique explique comment nous traitons vos données lors de l'utilisation
+                    Cette politique explique comment nous traitons vos données lors de l&apos;utilisation
                     de notre plateforme.
                   </p>
                   <p>
-                    En tant qu'application décentralisée (DApp), nous ne collectons et ne stockons
+                    En tant qu&apos;application décentralisée (DApp), nous ne collectons et ne stockons
                     aucune donnée personnelle sur nos serveurs. Toutes les interactions se font
                     directement avec la blockchain Ethereum via votre wallet.
                   </p>
@@ -111,12 +111,12 @@ export default function PrivacyPage() {
                     Les données enregistrées sur la blockchain sont utilisées uniquement pour:
                   </p>
                   <ul className="list-disc list-inside ml-4 space-y-2">
-                    <li>Gérer vos dépôts et retraits d'ETH</li>
+                    <li>Gérer vos dépôts et retraits d&apos;ETH</li>
                     <li>Afficher votre solde et votre historique de transactions</li>
                     <li>Assurer le bon fonctionnement des smart contracts</li>
                   </ul>
                   <p className="mt-4">
-                    Nous n'utilisons, ne vendons, ni ne partageons vos données avec des tiers.
+                    Nous n&apos;utilisons, ne vendons, ni ne partageons vos données avec des tiers.
                     Notre architecture décentralisée garantit que vous gardez le contrôle total
                     de vos informations.
                   </p>
@@ -135,7 +135,7 @@ export default function PrivacyPage() {
                   </p>
                   <ul className="list-disc list-inside ml-4 space-y-2">
                     <li>Nos smart contracts sont audités et vérifiés</li>
-                    <li>Nous n'avons jamais accès à vos clés privées</li>
+                    <li>Nous n&apos;avons jamais accès à vos clés privées</li>
                     <li>Toutes les transactions nécessitent votre approbation explicite</li>
                     <li>Le code est open source et peut être audité par la communauté</li>
                   </ul>
@@ -154,11 +154,11 @@ export default function PrivacyPage() {
                 <h2 className="text-2xl font-bold mb-4">Cookies et Tracking</h2>
                 <div className="space-y-4 text-muted-foreground">
                   <p>
-                    Bank DApp n'utilise PAS de cookies de tracking ou d'analyse. Nous ne suivons
-                    pas votre comportement de navigation et n'utilisons aucun outil d'analyse tiers.
+                    Bank DApp n&apos;utilise PAS de cookies de tracking ou d&apos;analyse. Nous ne suivons
+                    pas votre comportement de navigation et n&apos;utilisons aucun outil d&apos;analyse tiers.
                   </p>
                   <p>
-                    Le seul stockage local utilisé concerne vos préférences d'interface (comme le thème),
+                    Le seul stockage local utilisé concerne vos préférences d&apos;interface (comme le thème),
                     qui restent sur votre appareil.
                   </p>
                 </div>
@@ -169,13 +169,13 @@ export default function PrivacyPage() {
                 <h2 className="text-2xl font-bold mb-4">Vos Droits</h2>
                 <div className="space-y-4 text-muted-foreground">
                   <p>
-                    En tant qu'utilisateur de Bank DApp, vous avez le droit de:
+                    En tant qu&apos;utilisateur de Bank DApp, vous avez le droit de:
                   </p>
                   <ul className="list-disc list-inside ml-4 space-y-2">
                     <li>Accéder à toutes vos données on-chain via les explorateurs de blockchain</li>
                     <li>Retirer tous vos fonds à tout moment</li>
-                    <li>Cesser d'utiliser le service sans aucune restriction</li>
-                    <li>Vérifier le code source de l'application</li>
+                    <li>Cesser d&apos;utiliser le service sans aucune restriction</li>
+                    <li>Vérifier le code source de l&apos;application</li>
                   </ul>
                 </div>
               </div>
