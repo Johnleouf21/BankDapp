@@ -61,3 +61,9 @@ artifacts/contracts/Bank.sol/artifacts.d.ts
 artifacts/contracts/Bank.sol/Bank.json
 scripts/send-op-tx.ts
 ARCHITECTURE.md
+types/ethers-contracts/Bank.ts
+types/ethers-contracts/common.ts
+types/ethers-contracts/hardhat.d.ts
+types/ethers-contracts/index.ts
+types/ethers-contracts/factories/Bank__factory.ts
+types/ethers-contracts/factories/index.ts
