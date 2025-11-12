@@ -41,3 +41,23 @@ yarn-error.log*
 next-env.d.ts
 
 pnpm-lock.yaml
+.env.example
+hardhat.config.ts
+.vscode/settings.json
+ignition/deployments/chain-11155111/deployed_addresses.json
+ignition/deployments/chain-11155111/journal.jsonl
+ignition/deployments/chain-11155111/artifacts/BankModule#Bank.json
+ignition/deployments/chain-11155111/build-info/solc-0_8_28-a15c445484c162f09475ef8c339671df631c72c7.json
+ignition/modules/Bank.ts
+.gitignore
+cache/compile-cache.json
+.gitignore
+contracts/Bank.sol
+.gitignore
+artifacts/artifacts.d.ts
+artifacts/build-info/solc-0_8_28-a15c445484c162f09475ef8c339671df631c72c7.json
+artifacts/build-info/solc-0_8_28-a15c445484c162f09475ef8c339671df631c72c7.output.json
+artifacts/contracts/Bank.sol/artifacts.d.ts
+artifacts/contracts/Bank.sol/Bank.json
+scripts/send-op-tx.ts
+ARCHITECTURE.md
